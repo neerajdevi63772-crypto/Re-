@@ -1,6 +1,4 @@
-# Re-
-Kay re
-<!DOCTYPE html>
+
 <html lang="hi">
 <head>
     <meta charset="UTF-8">
